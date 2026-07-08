@@ -1,5 +1,5 @@
 {% set name = "coloc_sat" %}
-{% set version = "1.2.12" %}
+{% set version = "1.3.0" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
-  sha256: 82be052c4d67a69f92d8ff3a9dfa631580f20fe31ddbaaffbf5e865527cbf032
+  sha256: ec6b93bc8817b375c564e246988827cb8c7261ee30fbedfac2ecffc765206215
 
 build:
   noarch: python
